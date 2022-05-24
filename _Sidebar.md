@@ -3,7 +3,7 @@
 
 
 ### Team
-* [Team Members](https://github.com/codestates/Pointrip/wiki/Team)
+* [Team Members](https://github.com/codestates/Pointrip/wiki/Team-Members)
 * [Team Rules](https://github.com/codestates/Pointrip/wiki/Team-Rules)
 
 
