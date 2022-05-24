@@ -1,0 +1,1 @@
+https://github.com/codestates/Pointrip/wiki/Team-Rules
