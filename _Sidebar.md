@@ -7,6 +7,6 @@
 * [Team Rules](https://github.com/codestates/Pointrip/wiki/Team)
 
 ### Plan
-*[Requires]()
-*[Prototype]()
-*[Api]()
+* [Requires](https://github.com/codestates/Pointrip/wiki/Requires)
+* [Prototype](https://github.com/codestates/Pointrip/wiki/Prototype)
+* [Api](https://github.com/codestates/Pointrip/wiki/API)
