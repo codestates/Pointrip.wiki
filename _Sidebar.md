@@ -1,3 +1,7 @@
-### Category1
+### Home
+* [Home]()
+
+
+### Team
 * [Team Members](https://github.com/codestates/Pointrip/wiki/Team-Rules)
 * [Team Rules](https://github.com/codestates/Pointrip/wiki/Team)
