@@ -10,4 +10,5 @@
 ### Plan
 * [Requires](https://github.com/codestates/Pointrip/wiki/Requires)
 * [Prototype](https://github.com/codestates/Pointrip/wiki/Prototype)
+* [DB schema](https://github.com/codestates/Pointrip/wiki/DBSchema)
 * [Api](https://github.com/codestates/Pointrip/wiki/API)
