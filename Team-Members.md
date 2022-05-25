@@ -1,6 +1,6 @@
 # Team Members
 ### 박찬민
-* Github :CHARMIN-PARK
+* Github : https://github.com/charmingpark
 * Role : Team Member
 * Positon : Fronte-End
 * Stack : 
@@ -8,7 +8,7 @@
 
 
 ### 배상건
-* Github :
+* Github : https://github.com/yksvSG
 * Role : Team Member
 * Positon : Fronte-End
 * Stack : 
@@ -16,7 +16,7 @@
 
 
 ### 박지훈
-* Github :
+* Github : https://github.com/qkralsrl11
 * Role : Team Leader
 * Positon : Back-End
 * Stack : 
@@ -24,7 +24,7 @@
 
 
 ### 김정석
-* Github :
+* Github : https://github.com/privetin
 * Role : Team Member
 * Positon : Back-End
 * Stack : 
