@@ -1,5 +1,5 @@
 ### Home
-* [Home](https://github.com/codestates/Pointrip/wiki)
+* [Pointrip](https://github.com/codestates/Pointrip/wiki/%E2%9C%88-Pointrip)
 
 
 ### Team
