@@ -3,7 +3,8 @@
 
 <br><br>
 
-<img width="929" alt="스크린샷 2022-05-25 오후 5 21 01" src="https://user-images.githubusercontent.com/77973029/170217726-d57156eb-eac0-41b3-bdcb-ae2a3d1e3445.png">
+<img width="670" alt="스크린샷 2022-05-26 오후 2 14 41" src="https://user-images.githubusercontent.com/93868114/170420752-69e267b4-b666-4b16-8f22-1424ca868d97.png">
+
 
 <br><br>
 
