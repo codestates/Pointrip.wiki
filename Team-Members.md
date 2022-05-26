@@ -3,7 +3,7 @@
 * Github : https://github.com/charmingpark
 * Role : Team Member
 * Positon : Fronte-End
-* Stack : React, axios,
+* Stack : axios, redux, ts, js,  Styled-Component, react-router, react-hooks, html
 * Works : 
 
 
@@ -11,7 +11,7 @@
 * Github : https://github.com/yksvSG
 * Role : Team Member
 * Positon : Fronte-End
-* Stack : React, axios,
+* Stack : axios, redux, ts, js,  Styled-Component, react-router, react-hooks, html
 * Works :
 
 
