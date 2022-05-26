@@ -12,3 +12,5 @@
 * [Prototype](https://github.com/codestates/Pointrip/wiki/Prototype)
 * [DB schema](https://github.com/codestates/Pointrip/wiki/DBSchema)
 * [Api](https://github.com/codestates/Pointrip/wiki/API)
+* [WireFrame]https://github.com/codestates/Pointrip/wiki/WireFrame
+* [UI-Design]https://github.com/codestates/Pointrip/wiki/UI-Design
