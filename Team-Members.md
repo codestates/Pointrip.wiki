@@ -3,7 +3,7 @@
 * Github : https://github.com/charmingpark
 * Role : Team Member
 * Positon : Fronte-End
-* Stack : 
+* Stack : React, axios,
 * Works : 
 
 
@@ -11,7 +11,7 @@
 * Github : https://github.com/yksvSG
 * Role : Team Member
 * Positon : Fronte-End
-* Stack : 
+* Stack : React, axios,
 * Works :
 
 
@@ -19,7 +19,7 @@
 * Github : https://github.com/qkralsrl11
 * Role : Team Leader
 * Positon : Back-End
-* Stack : 
+* Stack : Node.js, TypeScript, MySQL, TypeORM, Express
 * Works : 
 
 
@@ -27,5 +27,5 @@
 * Github : https://github.com/privetin
 * Role : Team Member
 * Positon : Back-End
-* Stack : 
+* Stack : Node.js, TypeScript, MySQL, TypeORM, Express
 * Works : 
