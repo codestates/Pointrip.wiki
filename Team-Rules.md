@@ -67,5 +67,5 @@
          
 
 5. 스택 사용
-- 프론트 : axios,
+- 프론트 : axios, redux, ts, js, Styled-Component, react-router, react-hooks, html
 - 백엔드 : node.js,
