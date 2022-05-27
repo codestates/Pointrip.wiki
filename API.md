@@ -1,2 +1,2 @@
 ### API문서<br>
-*(https://pointrip.gitbook.io/pointrip-api/)
+* https://pointrip.gitbook.io/pointrip-api/
