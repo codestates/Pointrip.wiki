@@ -3,6 +3,7 @@
 
 
 ### Team
+* [LOGIN](https://github.com/codestates/Pointrip/wiki/What-is-means-%22LOGIN%22%3F)
 * [Members](https://github.com/codestates/Pointrip/wiki/Team-Members)
 * [Rules](https://github.com/codestates/Pointrip/wiki/Team-Rules)
 
