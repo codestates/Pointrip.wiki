@@ -58,14 +58,15 @@
             - fix conflict 로 커밋메시지와 PR 메시지를 작성해 merge 한다.
             - 충돌 발생 시 [Discord] → [#공지] → [#충돌 발생]
             
-            **npm, node 버전 통일**
+         
+         
+
+5. 스택 사용
+- 프론트 : axios, redux, ts, js, Styled-Component, react-router, react-hooks, html
+- 백엔드 : Node.js, TypeScript, MySQL, TypeORM, Express
+- npm, node 버전 통일
             
             - node -v: v16.14.2
             - npm -v: 8.5.5
             - React - v.6
             - 
-         
-
-5. 스택 사용
-- 프론트 : axios, redux, ts, js, Styled-Component, react-router, react-hooks, html
-- 백엔드 : node.js,
