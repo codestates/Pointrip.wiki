@@ -64,7 +64,7 @@
 5. 스택 사용
 - 프론트 : axios, redux, ts, js, Styled-Component, react-router, react-hooks, html
 - 백엔드 : Node.js, TypeScript, MySQL, TypeORM, Express
-- npm, node 버전 통일
+- npm, node 버전 통일<br>
             - node -v: v16.14.2
             - npm -v: 8.5.5
             - React - v.6
