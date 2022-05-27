@@ -1,2 +1,3 @@
-https://dbdiagram.io/d/628d1f51f040f104c18c14a1
-![image](https://user-images.githubusercontent.com/77973029/170615233-40d2e5a7-82a4-46ed-85c1-1ae443b9959a.png)
+[Link to the DB schema](https://dbdiagram.io/d/628d1f51f040f104c18c14a1)
+![PoinTrip-DB-schema](https://user-images.githubusercontent.com/81558906/170643300-ea8ff0e6-8dfb-42f3-ae4f-2f034da69afd.png)
+
