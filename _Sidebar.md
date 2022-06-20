@@ -10,6 +10,7 @@
 
 ### Plan
 * [Requirement](https://github.com/codestates/Pointrip/wiki/Requirement)
+* [Skill](https://github.com/codestates/Pointrip/wiki/Skils-Stack)
 * [Wireframe](https://github.com/codestates/Pointrip/wiki/WireFrame)
 * [UI-Design](https://github.com/codestates/Pointrip/wiki/UI-Design)
 * [DB schema](https://github.com/codestates/Pointrip/wiki/DB-Schema)
