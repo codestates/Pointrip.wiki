@@ -1,6 +1,8 @@
 [Link to the DB schema](https://dbdiagram.io/d/62b04f4769be0b672c01984b)
-![Untitled (1)](https://user-images.githubusercontent.com/77973029/174585417-05a81848-1f66-45cb-819d-28ae678b398b.png)
+![Untitled (2)](https://user-images.githubusercontent.com/77973029/174591308-a85a7c27-446f-4718-8f31-1b2a8fab3b93.png)
+
 - ### users
+
 
 
 
