@@ -27,8 +27,8 @@
 * Positon : Back-End
 * Stack : Node.js, TypeScript, MySQL, TypeORM, Express
 * Works : <br>
-Post , Saved, Photo 구현, Multer를 사용하여 FORM-DATA(image) 처리, S3버킷을 이용한 이미지 저장, OAuth를 사용하여 소셜 로그인 구현<br>
-EC2, 로드밸런서, route53, ACM을 사용하여 https 인증, RDS를 이용한 데이터 관리 (Mysql 사용), EC2, S3, CloudFront를 이용한 배포
+Post , Saved, Photo 구현, Multer를 사용하여 FORM-DATA(image) 처리, S3버킷을 이용한 이미지 저장,<br> OAuth를 사용하여 소셜 로그인 구현
+EC2, 로드밸런서, route53, ACM을 사용하여 https 인증, <br>RDS를 이용한 데이터 관리 (Mysql 사용), EC2, S3, CloudFront를 이용한 배포
 
 
 ### 김정석
