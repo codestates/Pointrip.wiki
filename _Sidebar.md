@@ -1,6 +1,6 @@
 ### Home
-* [Pointrip](https://github.com/codestates/Pointrip/wiki)
-* [ProjectURL](https://pointrip.net/)
+* [WELCOME TO Pointrip](https://github.com/codestates/Pointrip/wiki)
+* [GO Pointrip](https://pointrip.net/)
 
 ### Team
 * [LOGIN](https://github.com/codestates/Pointrip/wiki/What-is-means-%22LOGIN%22%3F)
