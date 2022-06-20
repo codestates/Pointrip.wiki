@@ -7,11 +7,7 @@
 * Role : Team Member
 * Positon : Fronte-End
 * Stack : axios, redux, ts, js,  Styled-Component, react-router, react-hooks, html
-* Works : 
-- 제플린, adobeXD를 이용한 페이지 디자인
-- 전반적인 페이지 디자인을 CSS와 styled-component를 사용하여 구현
-- react-hook-form과 axios를 통해 회원가입, 사용자 프로필수정 페이지 구현
-- react-router-dom을 통해 모든 페이지 라우터 구축, privateRoute를 이용해 접근권한 제어 
+* Works : 제플린, adobeXD를 이용한 페이지 디자인 ,전반적인 페이지 디자인을 CSS와 styled-component를 사용하여 구현<br>react-hook-form과 axios를 통해 회원가입, 사용자 프로필수정 페이지 구현, react-router-dom을 통해 모든 페이지 라우터 구축, privateRoute를 이용해 접근권한 제어 
 
 
 
