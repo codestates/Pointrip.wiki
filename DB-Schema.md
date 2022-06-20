@@ -7,14 +7,14 @@
 | field      | type      | null | key | default | extra          | note        |
 |------------|-----------|------|-----|---------|----------------|-------------|
 | id         | int       | no   | pk  | null    | auto_increment |             |
-| nickname   | varchar   | no   |     | null    |                |             |
+| username   | varchar   | no   |     | null    |                |             |
 | password   | varchar   | no   |     | null    |                |             |
-| bio        | varchar   | no   |     | null    |                |             |
+| introduction        | varchar   | no   |     | null    |                |             |
 | email      | varchar   | no   |     | null    |                |             |
-| phone      | varchar   | no   |     | null    |                |             |
-| image      | varchar   | no   |     | null    |                |             |
+| profileImg      | varchar   | no   |     | null    |                |             |
 | created_at | timestamp | no   |     | null    |                |             |
-| is_admin   | boolean   | no   |     | null    |                |             |
+| update_at | timestamp | no   |     | null    |                |             |
+| is_admin   | tinyint   | no   |     | null    |                |             |
 - ### saved
 
 | field   | type | null | key | default | extra          | note |
