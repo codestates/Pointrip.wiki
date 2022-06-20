@@ -1,6 +1,8 @@
-[Link to the DB schema](https://dbdiagram.io/d/628d1f51f040f104c18c14a1)
-![PoinTrip-DB-schema](https://user-images.githubusercontent.com/81558906/170643300-ea8ff0e6-8dfb-42f3-ae4f-2f034da69afd.png)
+[Link to the DB schema](https://dbdiagram.io/d/62b04f4769be0b672c01984b)
+![Untitled (1)](https://user-images.githubusercontent.com/77973029/174585417-05a81848-1f66-45cb-819d-28ae678b398b.png)
 - ### users
+
+
 
 | field      | type      | null | key | default | extra          | note        |
 |------------|-----------|------|-----|---------|----------------|-------------|
