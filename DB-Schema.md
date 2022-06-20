@@ -29,37 +29,33 @@
 | field      | type      | null | key | default | extra          | note            |
 |------------|-----------|------|-----|---------|----------------|-----------------|
 | id         | int       | no   | pk  | null    | auto_increment |                 |
-| user_id    | int       | no   | fk  | null    |                |                 |
-| user_order | int       | no   |     | null    |                | user's nth post |
+| user_Id    | int       | no   | fk  | null    |                |                 |
+| address | varchar       | no   |     | null    |                | user's nth post |
 | title      | varchar   | no   |     | null    |                |                 |
 | day        | date      | no   |     | null    |                |                 |
-| created_at | timestamp | no   |     | null    |                |                 |
-- ### points
+| diary     | varchar   | no   |     | null    |                |                 |
 
-| field   | type    | null | key | default | extra          | note |
-|---------|---------|------|-----|---------|----------------|------|
-| id      | int     | no   | pk  | null    | auto_increment |      |
-| post_id | int     | no   | fk  | null    |                |      |
-| diary   | varchar | no   |     | null    |                |      |
-| address | varchar | no   |     | null    |                |      |
+| latitude      | varchar   | no   |     | null    |                |                 |
+
+| longitude      | varchar   | no   |     | null    |                |                 |
+
+| created_at | timestamp | no   |     | null    |                |                 |
+| update_at | timestamp | no   |     | null    |                |                 |
+
+
+
+
 - ### photos
 
 | field     | type    | null | key | default | extra          | note |
 |-----------|---------|------|-----|---------|----------------|------|
 | id        | int     | no   | pk  | null    | auto_increment |      |
-| point_id  | int     | no   | fk  | null    |                |      |
-| image     | varchar | no   |     | null    |                |      |
-| is_sample | boolean | no   |     | null    |                |      |
+| post_Id  | int     | no   | fk  | null    |                |      |
+| image1     | varchar | no   |     | null    |                |      |
+| image2     | varchar | no   |     | null    |                |      |
+| image3     | varchar | no   |     | null    |                |      |
+| image4     | varchar | no   |     | null    |                |      |
+| image5     | varchar | no   |     | null    |                |      |
+
+
 - ### posts_hashtags
-
-| field      | type | null | key | default | extra          | note |
-|------------|------|------|-----|---------|----------------|------|
-| id         | int  | no   | pk  | null    | auto_increment |      |
-| post_id    | int  | no   | fk  | null    |                |      |
-| hashtag_id | int  | no   | fk  | null    |                |      |
-- ### hashtags
-
-| field   | type    | null | key | default | extra          | note |
-|---------|---------|------|-----|---------|----------------|------|
-| id      | int     | no   | pk  | null    | auto_increment |      |
-| content | varchar | no   |     | null    |                |      |
