@@ -34,11 +34,8 @@
 | title      | varchar   | no   |     | null    |                |                 |
 | day        | date      | no   |     | null    |                |                 |
 | diary     | varchar   | no   |     | null    |                |                 |
-
 | latitude      | varchar   | no   |     | null    |                |                 |
-
 | longitude      | varchar   | no   |     | null    |                |                 |
-
 | created_at | timestamp | no   |     | null    |                |                 |
 | update_at | timestamp | no   |     | null    |                |                 |
 
@@ -57,5 +54,3 @@
 | image4     | varchar | no   |     | null    |                |      |
 | image5     | varchar | no   |     | null    |                |      |
 
-
-- ### posts_hashtags
